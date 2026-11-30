@@ -8,3 +8,6 @@
 .idea/
 *.iml
 
+
+# Build output
+build/
